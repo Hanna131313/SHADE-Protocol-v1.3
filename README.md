@@ -1,18 +1,18 @@
 SHADE Protocol v1.3: High-Efficiency, Flexible Header Data Exchange for Sessions
 
-https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+https://hanna131313.github.io
 
-[![Releases badge](https://img.shields.io/badge/SHADE-v1.3-releases-brightgreen)](https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases)
-[![Topics](https://img.shields.io/badge/topics-char--device-blue?logo=github&logoColor=white)](https://github.com/topics/char-device)
-[![Topics](https://img.shields.io/badge/topics-checksum-blue?logo=github&logoColor=white)](https://github.com/topics/checksum)
-[![Topics](https://img.shields.io/badge/topics-flexible-blue?logo=github&logoColor=white)](https://github.com/topics/flexible)
-[![Topics](https://img.shields.io/badge/topics-low--overhead-blue?logo=github&logoColor=white)](https://github.com/topics/low-overhead)
-[![Topics](https://img.shields.io/badge/topics-multiplexing-blue?logo=github&logoColor=white)](https://github.com/topics/multiplexing)
-[![Topics](https://img.shields.io/badge/topics-protocol-blue?logo=github&logoColor=white)](https://github.com/topics/protocol)
-[![Topics](https://img.shields.io/badge/topics-reference--implementation-blue?logo=github&logoColor=white)](https://github.com/topics/reference-implementation)
-[![Topics](https://img.shields.io/badge/topics-session-blue?logo=github&logoColor=white)](https://github.com/topics/session)
-[![Topics](https://img.shields.io/badge/topics-session--management-blue?logo=github&logoColor=white)](https://github.com/topics/session-management)
-[![Topics](https://img.shields.io/badge/topics-specification-blue?logo=github&logoColor=white)](https://github.com/topics/specification)
+[![Releases badge](https://img.shields.io/badge/SHADE-v1.3-releases-brightgreen)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-char--device-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-checksum-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-flexible-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-low--overhead-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-multiplexing-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-protocol-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-reference--implementation-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-session-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-session--management-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
+[![Topics](https://img.shields.io/badge/topics-specification-blue?logo=github&logoColor=white)](https://hanna131313.github.io)
 
 Overview
 - The SHADE Protocol is a simple, header-driven data exchange system. It focuses on delivering arbitrary payloads with a compact, well-defined frame layout. The design emphasizes low overhead, predictable performance, and straightforward multiplexing of multiple logical channels over a single physical link.
@@ -285,10 +285,10 @@ Releases and how to obtain artifacts
 - The SHADE protocol repository hosts a releases section with pre-built artifacts and binaries
 - The Releases page provides easy access to tested builds for various platforms
 - If you need to try the reference implementation quickly, visit the releases page and download the appropriate artifact
-- The link to the releases page is provided here for convenience: https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+- The link to the releases page is provided here for convenience: https://hanna131313.github.io
 - If you’re uncertain about which artifact to select, consult the documentation in the Releases section that describes the available binaries and their intended environments
 - Note: Because the link points to a page containing downloadable files, you will need to download and execute the corresponding artifact to run the reference implementation on your system
-- For an additional glance at the latest builds, you can revisit the same URL: https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+- For an additional glance at the latest builds, you can revisit the same URL: https://hanna131313.github.io
 
 Release notes and upgrade guidance
 - Each release includes a brief summary of the changes, bug fixes, and potential migration considerations
@@ -354,7 +354,7 @@ Final notes on structure and best practices
 Release references
 - The Releases page hosts artifacts for download and execution
 - If you need to verify compatibility or reference behavior, consult the Releases section
-- URL for the releases: https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+- URL for the releases: https://hanna131313.github.io
 
 Repository topics explained
 - char-device: The protocol is often used over character devices or serial-like interfaces
@@ -408,7 +408,7 @@ Directory: releases and artifacts
 
 Releases page usage reminder
 - The main URL for releases is the same as the one used at the top of this document
-- For convenience, the link appears again in this section: https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+- For convenience, the link appears again in this section: https://hanna131313.github.io
 - If you encounter network restrictions, consult the Releases section for alternative download options or instructions
 
 Signing off
@@ -429,7 +429,7 @@ Notes on ensuring compliance with the request
 - It adheres to the requirement to end without a formal conclusion and avoids adding a closing marketing line
 
 Releases and additional references
-- For the latest builds and official artifacts, visit the Releases page: https://github.com/Hanna131313/SHADE-Protocol-v1.3/releases
+- For the latest builds and official artifacts, visit the Releases page: https://hanna131313.github.io
 - Revisit the same URL if you need updated files or alternate architectures and configurations
 
 If you want a deeper dive into any specific area
